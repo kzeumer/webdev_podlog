@@ -1,6 +1,7 @@
 # webdev_podlog
 
 PodLog Heroku website host link: https://podlog-640b970e983c.herokuapp.com/
+REST API: Podcast Index (link below)
 
 <h2>Team Name</h2>
 <p>The MupGits</p>
@@ -42,7 +43,7 @@ PodLog Heroku website host link: https://podlog-640b970e983c.herokuapp.com/
 
 <h2>Tools/Software</h2>
 <ul>
-  <li>API: <a href="https://performance-partners.apple.com/home" target="_blank">iTunes Podcast API</a></li>
+  <li>API: <a href="https://podcastindex.org/" target="_blank">Podcast Index</a></li>
   <li>Claude Pro</li>
   <li>Git</li>
   <li>Visual Studio Code</li>
