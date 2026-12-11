@@ -1,3 +1,18 @@
+Post-Accessibility Testing 
+| Heuristic | Result |
+|---|---|
+|Visibility of system status | If user's search returns no podcasts, a message appears.|
+|Match between the system and the real world| Language fits for the purpose of the app. Logged, Rating, Favorites, etc. |
+|User control and freedom| Users can edit their logged podcast reviews, favorites, and more. Users can also undo an accidental deletion.|
+|Consistency and standards| Singular header page for all front-facing pages, with clear navigation bar.|
+|Error prevention| Can undo deleting reviews/favorites etc. Confirms delete requests.|
+|Recognition rather than recall| Aria labels applied appropriately, semantic HTML used throughout. All data entries are clearly labelled and signalled. |
+|Flexibility and efficiency of use| Users can search, edit, favorite, and delete podcasts from their profile.|
+|Aesthetic and minimalist design| No redundant links, buttons, etc. Clear, minimalist design. The busiest aspect of the design is the podcast cards.|
+|Help users recognize, diagnose, and recover from errors| Users are explained why search results returned nothing. Server responds to invalid/duplicated information.|
+|Help and documentation| Lack of podcasts on profile page is explained to user, and CTA is clear.|
+
+
 Baseline Check for Landing Page
 
 | Check | Result |
